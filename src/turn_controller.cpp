@@ -32,7 +32,7 @@ private:
   void SelectWaypoints() {
     switch (scene_number_) {
     case 1:
-      waypoints_ = {{0.0, 0.0, -0.5}, {0.0, 0.0, -0.5}, {0.0, 0.0, 1.0}};
+      waypoints_ = {{0.0, 0.0, -0.984}, {0.0, 0.0, 0.928}, {0.0, 0.0, 0.768}};
       max_turn_speed_ = 1.5;
       break;
     case 2:
